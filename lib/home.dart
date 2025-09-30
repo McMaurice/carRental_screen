@@ -21,7 +21,7 @@ class Home extends StatelessWidget {
             child: Row(
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
-                TextStylist('Whats car are you looking for?'),
+                TextStylist('What car are you looking for?'),
                 Expanded(child: Image.asset('assets/img/pic1.png')),
               ],
             ),
